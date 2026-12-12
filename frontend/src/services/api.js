@@ -2,10 +2,9 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000/api"
+    baseURL: "https://task-management-system-izyz.onrender.com/api"
 });
 
-// Automatically send the login token with every request
 API.interceptors.request.use((config) => {
     const token = localStorage.getItem("token");
 
